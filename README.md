@@ -3,7 +3,7 @@
 First-principles technical notes on **AI Agents, protocols, and LLM infrastructure** — grounded in official specs, source code, and papers, with architecture diagrams and clear boundaries.
 
 - **X (Deep-dive Articles)**: [@Tobin2027](https://x.com/Tobin2027)
-- **Zhihu**: 千里徐行
+- **Zhihu**: [千里徐行](https://www.zhihu.com/people/tobin-66)
 - **Xiaohongshu**: 西瓜AI学习🍉 (`6280733050`)
 
 ## Editorial Principles
